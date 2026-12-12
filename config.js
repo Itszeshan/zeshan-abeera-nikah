@@ -87,6 +87,7 @@ window.INVITE = {
 
   // Host contacts. Tap-to-call and WhatsApp use these.
   contacts: [
+    { name: "Salman Iqbal", phone: "+92 321 5839406" },
     { name: "Arsalan Iqbal", phone: "+92 322 4047365" }
   ],
 
